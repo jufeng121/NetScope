@@ -1,5 +1,9 @@
 # NetScope · 应用与网站分流
 
+## [下载发行版](https://github.com/jufeng121/NetScope/releases/latest)
+
+选择 **NetScope.exe**。下载单文件程序，先启动 Clash Verge 并切换到规则模式，再运行 NetScope。仓库提供 Windows 成品，未包含应用源码。PyYAML 的许可见 PyYAML-LICENSE.txt。
+
 Windows 下可单独运行 [NetScope.exe](./NetScope.exe)。下载后可用 SHA256SUMS.txt 核对文件。
 
 保持 Clash Verge 为规则模式，打开 NetScope.exe。
