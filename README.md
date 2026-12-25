@@ -1,5 +1,13 @@
 # NetScope · 应用与网站分流
 
+**© 2026 [jufeng121](https://github.com/jufeng121) · [Personal NC-SA 1.0](LICENSE) · 未经书面许可禁止商用**
+
+原创部分可免费用于非商业用途，允许学习、修改和免费分享。分发改版须保留署名、标明修改、公开完整对应源码并沿用相同许可。商业授权可通过本仓库联系作者。
+
+Non-commercial use only. Credit the author, identify changes and publish corresponding source under the same terms when sharing modifications.
+
+仓库仅提供应用成品，未提供应用源码。PyYAML 的 MIT 声明见 PyYAML-LICENSE.txt。Python、Tcl/Tk、OpenSSL 及其他组件保留各自许可。
+
 ## [下载发行版](https://github.com/jufeng121/NetScope/releases/latest)
 
 选择 **NetScope.exe**。下载单文件程序，先启动 Clash Verge 并切换到规则模式，再运行 NetScope。仓库提供 Windows 成品，未包含应用源码。PyYAML 的许可见 PyYAML-LICENSE.txt。
